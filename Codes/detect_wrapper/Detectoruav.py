@@ -44,7 +44,7 @@ class DroneDetection:
         parser.add_argument('--agnostic-nms', action='store_true', help='class-agnostic NMS')
         parser.add_argument('--augment', action='store_true', help='augumented inference')
         parser.add_argument('--update', action='store_true', help='update all models')
-        self.opt = parser.parse_args()  
+        self.opt = parser.parse_args(args=[])  
         
         self.device = select_device(self.opt.device)
         self.half = self.device.type != 'cpu' 

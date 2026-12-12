@@ -1,0 +1,19 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Extracted datasets and test videos
+Codes/testvideo/extracted/
+Codes/detect_wrapper/drone_data/images/
+
+# Model weights and extracted archives
+Codes/detect_wrapper/weights/best.pt
+Codes/detect_wrapper/weights/extracted/
+
+# Generated outputs
+Codes/result/demo_outputs/
+Codes/detect_wrapper/runs/
+
+# Backup files
+Codes/demo_detect_track_backup.py

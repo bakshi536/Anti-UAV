@@ -395,9 +395,8 @@ class  Tracker():
         
     def init_track(self, init_box, init_frame):
         self.tracker.init(init_box, init_frame)
-    def change_state(self, init_box):
-        self.tracker._roi = list(map(float, init_box))
-        # self.tracker.init(init_box, init_frame)
+    def change_state(self, init_box, init_frame):
+        self.tracker.init(init_box, init_frame)
     def on_track(self, frame):
         boundingbox = self.tracker.update(frame)
         boundingbox = [int(x) for x in boundingbox]
