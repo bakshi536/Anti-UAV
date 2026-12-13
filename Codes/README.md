@@ -5,11 +5,10 @@ An integrated UAV detection and tracking prototype built using the original Anti
 
 ## Demo Preview
 
-## Demo
-
 <p align="center">
   <img src="assets/demo.gif" width="700" alt="UAV Detection and Tracking Demo">
 </p>
+
 
 ## Sample Execution Output
 The prototype was tested on the `ir1.mp4` video with a detection interval of 10 frames.
