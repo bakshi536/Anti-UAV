@@ -104,18 +104,11 @@ python run.py --source testvideo/extracted/testvideo/ir4.mp4 --interval 10
 ### Command-line arguments
 
 | Argument | Description |
-
 |---|---|
-
 | `--source` | Input video path |
-
 | `--output` | Optional output video path |
-
 | `--interval` | Number of frames tracked between YOLO detections |
-
 | `--no-display` | Disable live display during processing |
-
-
 
 Example with a custom output path:
 
