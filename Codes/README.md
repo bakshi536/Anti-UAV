@@ -3,6 +3,17 @@
 
 An integrated UAV detection and tracking prototype built using the original Anti-UAV repository. The system processes prerecorded videos, detects UAVs using YOLO, and tracks detected targets using Kernelized Correlation Filters (KCF).
 
+## Demo Preview
+
+<p align="center">
+  <img src="assets/execution_output.png" width="650" alt="Execution Performance Summary">
+</p>
+
+## Sample Execution Output
+The prototype was tested on the `ir1.mp4` video with a detection interval of 10 frames.
+
+<img width="950" height="272" alt="image" src="https://github.com/user-attachments/assets/a1ce6372-67bf-482a-a8ca-0a731f042a01" />
+
 
 ## 1. Features
 
@@ -140,10 +151,6 @@ The pipeline also reports:
 - Total processing time
 - Overall processing FPS
 
-## Sample Execution Output
-The prototype was tested on the `ir1.mp4` video with a detection interval of 10 frames.
-
-<img width="950" height="272" alt="image" src="https://github.com/user-attachments/assets/a1ce6372-67bf-482a-a8ca-0a731f042a01" />
 
 ## 7. Implementation Notes
 
