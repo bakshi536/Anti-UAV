@@ -1,16 +1,10 @@
 
-
 # Anti-UAV Detection and Tracking Prototype
-
-
 
 An integrated UAV detection and tracking prototype built using the original Anti-UAV repository. The system processes prerecorded videos, detects UAVs using YOLO, and tracks detected targets using Kernelized Correlation Filters (KCF).
 
 
-
 ## 1. Features
-
-
 
 - UAV detection using the pretrained YOLO model.
 - Object tracking using KCF.
