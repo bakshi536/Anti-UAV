@@ -5,8 +5,10 @@ An integrated UAV detection and tracking prototype built using the original Anti
 
 ## Demo Preview
 
+## Demo
+
 <p align="center">
-  <img src="assets/execution_output.png" width="650" alt="Execution Performance Summary">
+  <img src="assets/demo.gif" width="700" alt="UAV Detection and Tracking Demo">
 </p>
 
 ## Sample Execution Output
