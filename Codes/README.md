@@ -1,6 +1,6 @@
 
 
-\# Anti-UAV Detection and Tracking Prototype
+# Anti-UAV Detection and Tracking Prototype
 
 
 
@@ -8,25 +8,20 @@ An integrated UAV detection and tracking prototype built using the original Anti
 
 
 
-\## 1. Features
+## 1. Features
 
 
 
-\- UAV detection using the pretrained YOLO model.
-
-\- Object tracking using KCF.
-
-\- Periodic YOLO detection to reinitialize tracking and reduce drift.
-
-\- Processing of prerecorded video inputs.
-
-\- Annotated output video with detection/tracking status.
-
-\- Performance statistics, including inference time and processing FPS.
+- UAV detection using the pretrained YOLO model.
+- Object tracking using KCF.
+- Periodic YOLO detection to reinitialize tracking and reduce drift.
+- Processing of prerecorded video inputs.
+- Annotated output video with detection/tracking status.
+- Performance statistics, including inference time and processing FPS.
 
 
 
-\## 2. Workflow
+## 2. Workflow
 
 
 
