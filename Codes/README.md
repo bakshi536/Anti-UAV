@@ -14,30 +14,18 @@ An integrated UAV detection and tracking prototype built using the original Anti
 - Performance statistics, including inference time and processing FPS.
 
 
-
 ## 2. Workflow
 
+1. Read frames from the input video.
+2. Run YOLO detection to identify the UAV.
+3. Initialize the KCF tracker using the detected bounding box.
+4. Track the UAV across subsequent frames using KCF.
+5. Run YOLO again after a configurable number of frames.
+6. Update the tracker with the latest detection.
+7. Save the annotated video and display performance statistics.
 
 
-1\. Read frames from the input video.
-
-2\. Run YOLO detection to identify the UAV.
-
-3\. Initialize the KCF tracker using the detected bounding box.
-
-4\. Track the UAV across subsequent frames using KCF.
-
-5\. Run YOLO again after a configurable number of frames.
-
-6\. Update the tracker with the latest detection.
-
-7\. Save the annotated video and display performance statistics.
-
-
-
-\## 3. Project Structure
-
-
+## 3. Project Structure
 
 ```text
 
@@ -70,90 +58,50 @@ Codes/
 ```
 
 
-
-\## 4. Requirements
-
-
+## 4. Requirements
 
 The prototype was developed and tested using:
 
-
-
-\- Python 3.8.20
-
-\- PyTorch 1.7.1
-
-\- Torchvision 0.8.2
-
-\- CUDA-enabled NVIDIA GPU
-
-\- OpenCV
-
-\- NumPy
-
-\- SciPy
-
-\- PyYAML
-
-\- tqdm
-
-\- Matplotlib
-
-\- Pillow
-
-\- Cython
-
-\- Numba
-
-
+- Python 3.8.20
+- PyTorch 1.7.1
+- Torchvision 0.8.2
+- CUDA-enabled NVIDIA GPU
+- OpenCV
+- NumPy
+- SciPy
+- PyYAML
+- tqdm
+- Matplotlib
+- Pillow
+- Cython
+- Numba
 
 The original repository's dependency requirements should also be followed.
 
-
-
-\## 5. Running the Prototype
-
-
+## 5. Running the Prototype
 
 Activate the Conda environment:
-
-
-
 ```bash
 
 conda activate antiuav
 
 ```
 
-
-
 Navigate to the Codes directory:
-
-
-
 ```bash
 
 cd Codes
 
 ```
 
-
-
 Run the pipeline on a sample video:
-
-
-
 ```bash
 
 python run.py --source testvideo/extracted/testvideo/ir4.mp4 --interval 10
 
 ```
 
-
-
-\### Command-line arguments
-
-
+### Command-line arguments
 
 | Argument | Description |
 
@@ -171,23 +119,17 @@ python run.py --source testvideo/extracted/testvideo/ir4.mp4 --interval 10
 
 Example with a custom output path:
 
-
-
 ```bash
 
 python run.py --source testvideo/extracted/testvideo/ir4.mp4 --interval 10 --output result/demo\_outputs/output.mp4
 
 ```
 
-
-
-\## 6. Output
+## 6. Output
 
 
 
 The annotated output video is saved by default in:
-
-
 
 ```text
 
@@ -195,47 +137,28 @@ result/demo\_outputs/
 
 ```
 
-
-
 The pipeline also reports:
 
 
-
-\- Average YOLO inference time
-
-\- Average KCF tracking time
-
-\- Number of YOLO detection frames
-
-\- Number of KCF tracking frames
-
-\- Total processing time
-
-\- Overall processing FPS
+- Average YOLO inference time
+- Average KCF tracking time
+- Number of YOLO detection frames
+- Number of KCF tracking frames
+- Total processing time
+- Overall processing FPS
 
 
+## 7. Implementation Notes
 
-\## 7. Implementation Notes
-
-
-
-\- YOLO is used for initial detection and periodic target redetection.
-
-\- KCF performs tracking between detection steps.
-
-\- The tracker is reinitialized using fresh YOLO detections.
-
-\- The detection interval can be adjusted depending on the video and tracking performance.
+- YOLO is used for initial detection and periodic target redetection.
+- KCF performs tracking between detection steps.
+- The tracker is reinitialized using fresh YOLO detections.
+- The detection interval can be adjusted depending on the video and tracking performance.
 
 
-
-\## 8. Acknowledgement
-
-
+## 8. Acknowledgement
 
 This prototype is based on the original Anti-UAV repository:
-
-
 
 https://github.com/ZhaoJ9014/Anti-UAV
 
